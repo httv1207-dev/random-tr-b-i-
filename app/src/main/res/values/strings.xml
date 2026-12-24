@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Trả Bài AI</string>
+    <string name="tab_camera_ai">Chọn AI</string>
+    <string name="tab_roster">Danh sách</string>
+    <string name="tab_history">Lịch sử</string>
+    <string name="camera_permission_title">Sẵn sàng gọi bài bằng Camera AI</string>
+    <string name="camera_permission_desc">Cấp quyền camera để chụp nhanh lớp học. AI sẽ nhận diện từng bạn và quay chọn ngẫu nhiên cực công bằng!</string>
+    <string name="camera_permission_cta">Cấp quyền Camera</string>
+    <string name="pick_from_gallery">Chọn ảnh có sẵn</string>
+</resources>

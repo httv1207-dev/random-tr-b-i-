@@ -1,0 +1,6 @@
+{
+  "name": "Trả Bài AI",
+  "description": "Ứng dụng chọn ngẫu nhiên người trả bài bằng camera tích hợp AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
